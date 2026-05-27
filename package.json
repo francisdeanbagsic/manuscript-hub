@@ -1,0 +1,14 @@
+{
+  "name": "research-web-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npx ngrok http 3000 --log=stdout\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "ngrok": "npx ngrok http 3000 --log=stdout"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "ngrok": "^5.0.0-beta.2"
+  }
+}
